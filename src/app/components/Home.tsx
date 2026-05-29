@@ -58,8 +58,16 @@ export default function Home() {
         borderBottom: '1px solid #e8e4dc',
         boxShadow: '0 2px 16px rgba(0,0,0,0.06)',
         marginBottom: 32,
+        width: '100vw',
+        marginLeft: 'calc(50% - 50vw)',
       }}>
-        <div style={{ padding: '24px 0' }}>
+      <div style={{
+        width: '100%',
+        maxWidth: 1200, 
+        margin: '0 auto',
+        padding: '24px 20px',
+        boxSizing: 'border-box',
+      }}>
           {/* Main search */}
           <div style={{ display: 'flex', gap: 12, marginBottom: 16 }}>
             <div style={{ flex: 1, position: 'relative' }}>
